@@ -1,0 +1,220 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2.sif to /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-11T01:35:59+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-11T01:35:59+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000007 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000007 --output ./derivatives bash './code/run.sh' '.' '000007' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000007/draft/dandiset.yaml?versionId=KrWuURlHUMrF6qC5x1_DBhkfaAddNrLO'"...
+2026-12-11T01:35:59+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.0.2"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000007 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314756/sub-anm00314756_ses-20151020T194211.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314756/sub-anm00314756_ses-20151023T141029.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314746/sub-anm00314746_ses-20151020T093604.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314746/sub-anm00314746_ses-20151022T151738.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314746/sub-anm00314746_ses-20151021T112541.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314757/sub-anm00314757_ses-20151021T180248.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314757/sub-anm00314757_ses-20151020T173731.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314758/sub-anm00314758_ses-20151021T101014.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314758/sub-anm00314758_ses-20151022T112047.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314758/sub-anm00314758_ses-20151020T104930.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314758/sub-anm00314758_ses-20151023T094901.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314760/sub-anm00314760_ses-20151020T155230.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314760/sub-anm00314760_ses-20151021T164427.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-anm00314760/sub-anm00314760_ses-20151022T163913.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD12/sub-BAYLORCD12_ses-20180125T191601.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD12/sub-BAYLORCD12_ses-20180126T122506.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD12/sub-BAYLORCD12_ses-20180128T220037.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD12/sub-BAYLORCD12_ses-20180129T160551.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD12/sub-BAYLORCD12_ses-20180130T153224.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD13/sub-BAYLORCD13_ses-20171211T135437.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD13/sub-BAYLORCD13_ses-20171212T131814.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD13/sub-BAYLORCD13_ses-20171213T135007.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD13/sub-BAYLORCD13_ses-20171214T103426.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD13/sub-BAYLORCD13_ses-20171215T133939.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD14/sub-BAYLORCD14_ses-20171024T112103.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD14/sub-BAYLORCD14_ses-20171025T114022.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD14/sub-BAYLORCD14_ses-20171026T150956.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD14/sub-BAYLORCD14_ses-20171027T115804.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD6/sub-BAYLORCD6_ses-20170610T135720.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD14/sub-BAYLORCD14_ses-20171028T165746.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD6/sub-BAYLORCD6_ses-20170611T140007.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD6/sub-BAYLORCD6_ses-20170612T125622.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD6/sub-BAYLORCD6_ses-20170614T111143.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD8/sub-BAYLORCD8_ses-20171016T121417.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD8/sub-BAYLORCD8_ses-20171017T114425.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD8/sub-BAYLORCD8_ses-20171018T123550.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD8/sub-BAYLORCD8_ses-20171019T123347.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORCD8/sub-BAYLORCD8_ses-20171020T124659.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL12/sub-BAYLORNL12_ses-20170610T122530.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL12/sub-BAYLORNL12_ses-20170611T124136.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL12/sub-BAYLORNL12_ses-20170612T115219.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL12/sub-BAYLORNL12_ses-20170614T094441.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL12/sub-BAYLORNL12_ses-20170613T123812.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL14/sub-BAYLORNL14_ses-20170602T114550.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL14/sub-BAYLORNL14_ses-20170603T153540.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL14/sub-BAYLORNL14_ses-20170604T150059.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL14/sub-BAYLORNL14_ses-20170605T123139.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL14/sub-BAYLORNL14_ses-20170606T094050.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL14/sub-BAYLORNL14_ses-20170607T130355.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL15/sub-BAYLORNL15_ses-20170602T095359.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL15/sub-BAYLORNL15_ses-20170604T121032.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL15/sub-BAYLORNL15_ses-20170605T093327.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL15/sub-BAYLORNL15_ses-20170607T094337.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000007/sub-BAYLORNL15/sub-BAYLORNL15_ses-20170603T122807.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 54)
+Registered 54 of 54 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000007 (--missing-file-content=stream, -J 8) ===
+2026-12-11 01:36:07,001 [    INFO] Validating 54 files
+2026-12-11 01:36:16,567 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:17,571 [    INFO] [1/54] sub-anm00314756/sub-anm00314756_ses-20151023T141029.nwb: 13 issues
+2026-12-11 01:36:17,826 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:17,890 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:18,128 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:18,188 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:18,702 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:18,726 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:18,952 [    INFO] [2/54] sub-anm00314756/sub-anm00314756_ses-20151020T194211.nwb: 13 issues
+2026-12-11 01:36:19,029 [    INFO] [3/54] sub-anm00314757/sub-anm00314757_ses-20151021T180248.nwb: 13 issues
+2026-12-11 01:36:19,341 [    INFO] [4/54] sub-anm00314757/sub-anm00314757_ses-20151020T173731.nwb: 13 issues
+2026-12-11 01:36:19,346 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:19,441 [    INFO] [5/54] sub-BAYLORCD14/sub-BAYLORCD14_ses-20171026T150956.nwb: 13 issues
+2026-12-11 01:36:20,217 [    INFO] [6/54] sub-BAYLORCD14/sub-BAYLORCD14_ses-20171024T112103.nwb: 13 issues
+2026-12-11 01:36:20,252 [    INFO] [7/54] sub-BAYLORCD14/sub-BAYLORCD14_ses-20171028T165746.nwb: 13 issues
+2026-12-11 01:36:20,691 [    INFO] [8/54] sub-BAYLORCD14/sub-BAYLORCD14_ses-20171025T114022.nwb: 13 issues
+2026-12-11 01:36:21,321 [    INFO] [9/54] sub-BAYLORCD14/sub-BAYLORCD14_ses-20171027T115804.nwb: 13 issues
+2026-12-11 01:36:22,462 [    INFO] [10/54] sub-BAYLORCD6/sub-BAYLORCD6_ses-20170611T140007.nwb: 13 issues
+2026-12-11 01:36:22,650 [    INFO] [11/54] sub-BAYLORCD6/sub-BAYLORCD6_ses-20170614T111143.nwb: 13 issues
+2026-12-11 01:36:22,932 [    INFO] [12/54] sub-BAYLORCD6/sub-BAYLORCD6_ses-20170612T125622.nwb: 13 issues
+2026-12-11 01:36:23,007 [    INFO] [13/54] sub-BAYLORCD6/sub-BAYLORCD6_ses-20170610T135720.nwb: 13 issues
+2026-12-11 01:36:23,586 [    INFO] [14/54] sub-BAYLORCD12/sub-BAYLORCD12_ses-20180128T220037.nwb: 13 issues
+2026-12-11 01:36:24,173 [    INFO] [15/54] sub-BAYLORCD12/sub-BAYLORCD12_ses-20180130T153224.nwb: 13 issues
+2026-12-11 01:36:24,258 [    INFO] [16/54] sub-BAYLORCD12/sub-BAYLORCD12_ses-20180126T122506.nwb: 13 issues
+2026-12-11 01:36:25,063 [    INFO] [17/54] sub-BAYLORCD12/sub-BAYLORCD12_ses-20180125T191601.nwb: 13 issues
+2026-12-11 01:36:25,779 [    INFO] [18/54] sub-BAYLORCD12/sub-BAYLORCD12_ses-20180129T160551.nwb: 13 issues
+2026-12-11 01:36:26,145 [    INFO] [19/54] sub-BAYLORCD13/sub-BAYLORCD13_ses-20171214T103426.nwb: 13 issues
+2026-12-11 01:36:26,277 [    INFO] [20/54] sub-BAYLORCD13/sub-BAYLORCD13_ses-20171213T135007.nwb: 13 issues
+2026-12-11 01:36:26,405 [    INFO] [21/54] sub-BAYLORCD13/sub-BAYLORCD13_ses-20171215T133939.nwb: 13 issues
+2026-12-11 01:36:26,760 [    INFO] [22/54] sub-BAYLORCD13/sub-BAYLORCD13_ses-20171212T131814.nwb: 13 issues
+2026-12-11 01:36:27,544 [    INFO] [23/54] sub-BAYLORCD13/sub-BAYLORCD13_ses-20171211T135437.nwb: 13 issues
+2026-12-11 01:36:28,335 [    INFO] [24/54] sub-BAYLORNL12/sub-BAYLORNL12_ses-20170613T123812.nwb: 13 issues
+2026-12-11 01:36:29,324 [    INFO] [25/54] sub-BAYLORNL12/sub-BAYLORNL12_ses-20170612T115219.nwb: 13 issues
+2026-12-11 01:36:29,540 [    INFO] [26/54] sub-anm00314760/sub-anm00314760_ses-20151022T163913.nwb: 13 issues
+2026-12-11 01:36:29,674 [    INFO] [27/54] sub-BAYLORNL12/sub-BAYLORNL12_ses-20170614T094441.nwb: 13 issues
+2026-12-11 01:36:29,745 [    INFO] [28/54] sub-BAYLORNL12/sub-BAYLORNL12_ses-20170610T122530.nwb: 13 issues
+2026-12-11 01:36:29,945 [    INFO] [29/54] sub-anm00314760/sub-anm00314760_ses-20151021T164427.nwb: 13 issues
+2026-12-11 01:36:30,829 [    INFO] [30/54] sub-anm00314760/sub-anm00314760_ses-20151020T155230.nwb: 13 issues
+2026-12-11 01:36:31,550 [    INFO] [31/54] sub-BAYLORCD8/sub-BAYLORCD8_ses-20171019T123347.nwb: 13 issues
+2026-12-11 01:36:31,846 [    INFO] [32/54] sub-BAYLORNL12/sub-BAYLORNL12_ses-20170611T124136.nwb: 13 issues
+2026-12-11 01:36:33,059 [    INFO] [33/54] sub-BAYLORCD8/sub-BAYLORCD8_ses-20171020T124659.nwb: 13 issues
+2026-12-11 01:36:35,083 [    INFO] [34/54] sub-BAYLORCD8/sub-BAYLORCD8_ses-20171016T121417.nwb: 13 issues
+2026-12-11 01:36:35,514 [    INFO] [35/54] sub-BAYLORNL15/sub-BAYLORNL15_ses-20170602T095359.nwb: 13 issues
+2026-12-11 01:36:35,622 [    INFO] [36/54] sub-BAYLORNL15/sub-BAYLORNL15_ses-20170607T094337.nwb: 13 issues
+2026-12-11 01:36:35,770 [    INFO] [37/54] sub-BAYLORNL15/sub-BAYLORNL15_ses-20170604T121032.nwb: 13 issues
+2026-12-11 01:36:35,808 [    INFO] [38/54] sub-BAYLORNL15/sub-BAYLORNL15_ses-20170605T093327.nwb: 13 issues
+2026-12-11 01:36:35,840 [    INFO] [39/54] sub-BAYLORCD8/sub-BAYLORCD8_ses-20171018T123550.nwb: 13 issues
+2026-12-11 01:36:36,579 [    INFO] [40/54] sub-BAYLORNL15/sub-BAYLORNL15_ses-20170603T122807.nwb: 13 issues
+2026-12-11 01:36:38,306 [    INFO] [41/54] sub-anm00314758/sub-anm00314758_ses-20151021T101014.nwb: 13 issues
+2026-12-11 01:36:55,224 [    INFO] [42/54] sub-BAYLORCD8/sub-BAYLORCD8_ses-20171017T114425.nwb: 13 issues
+2026-12-11 01:36:58,460 [    INFO] [43/54] sub-anm00314758/sub-anm00314758_ses-20151023T094901.nwb: 13 issues
+2026-12-11 01:36:58,676 [    INFO] [44/54] sub-anm00314758/sub-anm00314758_ses-20151020T104930.nwb: 13 issues
+2026-12-11 01:36:58,707 [    INFO] [45/54] sub-anm00314758/sub-anm00314758_ses-20151022T112047.nwb: 13 issues
+2026-12-11 01:36:58,933 [    INFO] [46/54] sub-anm00314746/sub-anm00314746_ses-20151020T093604.nwb: 13 issues
+2026-12-11 01:36:59,087 [    INFO] [47/54] sub-anm00314746/sub-anm00314746_ses-20151022T151738.nwb: 13 issues
+2026-12-11 01:36:59,208 [    INFO] [48/54] sub-anm00314746/sub-anm00314746_ses-20151021T112541.nwb: 13 issues
+2026-12-11 01:36:59,269 [    INFO] [49/54] sub-BAYLORNL14/sub-BAYLORNL14_ses-20170607T130355.nwb: 13 issues
+2026-12-11 01:36:59,284 [    INFO] [50/54] sub-BAYLORNL14/sub-BAYLORNL14_ses-20170606T094050.nwb: 13 issues
+2026-12-11 01:37:02,030 [    INFO] [51/54] sub-BAYLORNL14/sub-BAYLORNL14_ses-20170604T150059.nwb: 13 issues
+2026-12-11 01:37:02,303 [    INFO] [52/54] sub-BAYLORNL14/sub-BAYLORNL14_ses-20170605T123139.nwb: 13 issues
+2026-12-11 01:37:02,533 [    INFO] [53/54] sub-BAYLORNL14/sub-BAYLORNL14_ses-20170603T153540.nwb: 13 issues
+2026-12-11 01:37:28,553 [    INFO] [54/54] sub-BAYLORNL14/sub-BAYLORNL14_ses-20170602T114550.nwb: 13 issues
+2026-12-11 01:37:29,878 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 756
+By severity:
+  ERROR: 540
+  WARNING: 162
+  INFO: 54
+By validator:
+  pynwb: 486
+  nwbinspector: 216
+  dandi: 54
+By standard:
+  NWB: 486
+  N/A: 216
+  DANDI-LAYOUT: 54
+2026-12-11 01:37:29,878 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.11-01.36.04Z-3914.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-11 01:37:30,623 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.11-01.37.30Z-17330.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000007/000007/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000007/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-11T01:37:34+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000007 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000007 --output ./derivatives bash './code/run.sh' '.' '000007' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000007/draft/dandiset.yaml?versionId=KrWuURlHUMrF6qC5x1_DBhkfaAddNrLO'
+Log files location: ./logs/duct_
+Wall Clock Time: 94.706 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 1.7 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 160.7 GB
+Memory Peak Percentage: 12.00%
+Memory Average Percentage: 9.63%
+CPU Peak Usage: 437.70%
+Average CPU Usage: 156.66%
+
